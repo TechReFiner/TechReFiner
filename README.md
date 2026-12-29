@@ -3,7 +3,7 @@
 Practical explainers, step-by-step tutorials, and developer tools across software engineering, system design, AI workflows, and web/mobile stacks.
 
 #### Tools We Build
-- **[PlanForge](https://techrefiner.web.app/#tools)** *(paid source code)* — Dependency-free TypeScript floor planner and live quoting engine for Angular, React, and Vue. [Try the live demo](https://techrefiner.web.app/#tools).
+- **[PlanForge](https://techrefiner.web.app/#tools)** *(paid source code)* — Dependency-free TypeScript floor planner and live quoting engine for Angular, React, and Vue. [Try the live demo](https://planforge.web.app).
 - **[PlotStamp: GPS Map Camera](https://techrefiner.web.app/#tools)** — Offline-first Android GPS map camera and field-reporting app built for budget devices.
 
 #### Learn With Us
