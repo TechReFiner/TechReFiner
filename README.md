@@ -14,4 +14,5 @@ Practical explainers, step-by-step tutorials, and developer tools across softwar
 - Website: [techrefiner.web.app](https://techrefiner.web.app)
 - YouTube: [@techrefiner](https://www.youtube.com/@techrefiner)
 - X: [@techrefiner](https://x.com/techrefiner)
+- Support the free tutorials: [Sponsor on GitHub](https://github.com/sponsors/TechReFiner)
 - Licensing, support, or inquiries: `techrefiner@gmail.com`
